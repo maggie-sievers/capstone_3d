@@ -1,0 +1,103 @@
+<!-- AI Assistance Credit: ChatGPT used for coding help and debugging -->
+
+/* Resets default browser spacing for consistency */
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+/* Base typography and page background */
+body {
+  font-family: 'Montserrat', sans-serif;
+  background: #f7f4f1;
+  color: #222;
+  line-height: 1.6;
+}
+
+/* Full-screen hero section layout */
+.hero {
+  height: 100vh; /* makes section fill entire screen */
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  text-align: center;
+  background: linear-gradient(white, #f0ebe6);
+}
+
+/* Main product title styling */
+.hero h1 {
+  font-family: 'Cormorant Garamond', serif;
+  font-size: 3.5rem;
+}
+
+/* Price styling to highlight product value */
+.price {
+  margin-top: 10px;
+  font-size: 1.5rem;
+  color: #b68b4c;
+}
+
+/* Button used for scrolling navigation */
+.hero-btn {
+  display: inline-block;
+  margin-top: 20px;
+  padding: 10px 25px;
+  background: #b68b4c;
+  color: white;
+  text-decoration: none;
+  border-radius: 25px;
+}
+
+/* Shared spacing for main sections */
+.viewer-section,
+.features {
+  padding: 60px 20px;
+  text-align: center;
+}
+
+/* 3D model container styling */
+.model-viewer {
+  width: 100%;
+  max-width: 900px;
+  height: 500px;
+  margin: auto;
+  border-radius: 20px;
+}
+
+/* Feature cards layout using flexbox */
+.feature-grid {
+  display: flex;
+  gap: 20px;
+  justify-content: center;
+  flex-wrap: wrap;
+}
+
+/* Individual feature card styling */
+.feature-card {
+  background: white;
+  padding: 20px;
+  width: 250px;
+  border-radius: 15px;
+  box-shadow: 0 5px 15px rgba(0,0,0,0.1);
+}
+
+/* Footer styling for credits section */
+footer {
+  text-align: center;
+  padding: 40px;
+  background: #111;
+  color: white;
+}
+
+/* Responsive design for mobile devices */
+@media (max-width: 768px) {
+
+  .hero h1 {
+    font-size: 2.2rem;
+  }
+
+  .model-viewer {
+    height: 350px;
+  }
+}
